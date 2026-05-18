@@ -14,10 +14,18 @@
         }
         .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
         header {
-            padding: 60px 0 40px;
-            text-align: center;
             background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
             border-bottom: 2px solid #00d4ff;
+        }
+        .hero-image {
+            width: 100%;
+            max-width: 900px;
+            display: block;
+            margin: 0 auto;
+        }
+        .header-content {
+            padding: 30px 20px;
+            text-align: center;
         }
         .logo { font-size: 3rem; font-weight: 900; letter-spacing: -2px; }
         .logo span { color: #00d4ff; }
@@ -94,6 +102,34 @@
             transition: transform 0.2s, box-shadow 0.2s;
         }
         .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px #00d4ff44; }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .gallery-item {
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #222;
+            transition: border-color 0.3s;
+        }
+        .gallery-item:hover { border-color: #00d4ff; }
+        .gallery-item img {
+            width: 100%;
+            display: block;
+            aspect-ratio: 1;
+            object-fit: cover;
+        }
+        .gallery-placeholder {
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #141414;
+            color: #555;
+            font-size: 0.9rem;
+        }
         footer {
             text-align: center;
             padding: 30px 0;
@@ -113,9 +149,12 @@
 </head>
 <body>
     <header>
-        <div class="container">
-            <h1 class="logo">Sneakers<span>Doc</span></h1>
-            <p class="tagline">Professional sneaker cleaning — we pick up & deliver</p>
+        <img src="hero.jpg" alt="Sneakers Doc - Revive tus tenis" class="hero-image">
+        <div class="header-content">
+            <div class="container">
+                <h1 class="logo">Sneakers<span>Doc</span></h1>
+                <p class="tagline">Revive tus tenis — Recogemos y entregamos a domicilio</p>
+            </div>
         </div>
     </header>
 
@@ -125,23 +164,23 @@
             <div class="features">
                 <div class="feature">
                     <div class="feature-icon">📱</div>
-                    <h3>1. Book</h3>
-                    <p>Message us on WhatsApp or Instagram to schedule a pickup</p>
+                    <h3>1. Agenda</h3>
+                    <p>Escríbenos por WhatsApp o Instagram para programar la recolección</p>
                 </div>
                 <div class="feature">
                     <div class="feature-icon">🚗</div>
-                    <h3>2. We Pick Up</h3>
-                    <p>We come to your door and collect your sneakers</p>
+                    <h3>2. Recogemos</h3>
+                    <p>Vamos a tu puerta a recoger tus tenis</p>
                 </div>
                 <div class="feature">
                     <div class="feature-icon">✨</div>
-                    <h3>3. We Clean</h3>
-                    <p>Professional deep clean with premium products</p>
+                    <h3>3. Limpiamos</h3>
+                    <p>Lavado profesional con vapor, cepillo eléctrico y a mano</p>
                 </div>
                 <div class="feature">
                     <div class="feature-icon">🏠</div>
-                    <h3>4. We Deliver</h3>
-                    <p>Fresh sneakers delivered back to you like new</p>
+                    <h3>4. Entregamos</h3>
+                    <p>Tus tenis como nuevos directo a tu puerta</p>
                 </div>
             </div>
         </div>
@@ -164,17 +203,35 @@
         </div>
     </section>
 
+    <section id="gallery">
+        <div class="container">
+            <h2>Galería</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">+ Envía más fotos</div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">+ Envía más fotos</div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">+ Envía más fotos</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section class="cta">
         <div class="container">
-            <h2>Ready for Fresh Kicks?</h2>
-            <p>Book your pickup today. We'll handle the rest.</p>
-            <a href="#" class="btn" id="cta-btn">Book Now</a>
+            <h2>¿Listo para tenis como nuevos?</h2>
+            <p>Agenda tu recolección hoy. Nosotros nos encargamos del resto.</p>
+            <a href="#" class="btn" id="cta-btn">Agendar Ahora</a>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 Sneakers Doc. All rights reserved.</p>
+            <p><small>Precio por par: <strong>$10</strong> | 5+ pares: <strong>$8</strong> por par</small></p>
+            <p>&copy; 2026 Sneakers Doc. Todos los derechos reservados.</p>
             <div class="social-links">
                 <a href="#">Instagram</a>
                 <a href="#">Facebook</a>
